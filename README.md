@@ -159,6 +159,50 @@ Sports section of BFC Live, hosted on a Vercel subdomain.
 
 ### 📈 Contribution Graph
 
+
+## 📊 GitHub Activity
+
+<div align="center">
+
+<table>
+  <tr>
+    <td align="center">
+      <b>⚡ Contribution Calendar</b>
+      <br><br>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://ghchart.rshah.org/38BDF8/arifuldaud" />
+        <img alt="Contribution Chart" src="https://ghchart.rshah.org/0284C7/arifuldaud" width="100%" />
+      </picture>
+    </td>
+  </tr>
+</table>
+
+<br>
+
+![Followers](https://img.shields.io/github/followers/arifuldaud?style=for-the-badge&logo=github&logoColor=38BDF8&labelColor=0F172A&color=38BDF8)
+![Profile Views](https://komarev.com/ghpvc/?username=arifuldaud&style=for-the-badge&color=38BDF8&labelColor=0F172A&label=VIEWS)
+
+<br>
+
+<table>
+  <tr>
+    <td align="center">
+      <b>🔥 Streak</b>
+      <br><br>
+      <img src="https://streak-stats.demolab.com/?user=arifuldaud&theme=tokyonight&hide_border=true&border_radius=12" alt="GitHub Streak" />
+    </td>
+  </tr>
+</table>
+
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arifuldaud/arifuldaud/output/github-snake-dark.svg" />
+  <img alt="Contribution Snake" src="https://raw.githubusercontent.com/arifuldaud/arifuldaud/output/github-snake.svg" />
+</picture>
+
+</div>
+
 <div align="center">
 
 <img alt="Contribution Chart" src="https://ghchart.rshah.org/38BDF8/arifuldaud" width="100%" />
