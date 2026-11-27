@@ -158,14 +158,8 @@ Sports section of BFC Live, hosted on a Vercel subdomain.
 ## 📊 GitHub Statistics & Analysis
 
 ### 📈 Contribution Graph
-
 <div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=arifuldaud&bg_color=0D1117&color=38BDF8&line=38BDF8&point=FFFFFF&area=true&area_color=38BDF8&hide_border=true&radius=16&height=300&custom_title=Md%20Ariful%20Islam%20%7C%20Contribution%20Activity&title_color=FFFFFF" />
-  <img alt="Contribution Graph" src="https://github-readme-activity-graph.vercel.app/graph?username=arifuldaud&bg_color=FFFFFF&color=0284C7&line=0284C7&point=0F172A&area=true&area_color=0284C7&hide_border=true&radius=16&height=300&custom_title=Md%20Ariful%20Islam%20%7C%20Contribution%20Activity&title_color=0F172A" width="100%" />
-</picture>
-
+<img alt="Contribution Graph" src="https://github-readme-activity-graph.vercel.app/graph?username=arifuldaud&theme=react-dark&hide_border=true&area=true" width="100%" />
 </div>
 
 ### 🔥 Streak & Stats
