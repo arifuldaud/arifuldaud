@@ -161,7 +161,7 @@ Sports section of BFC Live, hosted on a Vercel subdomain.
 
 <div align="center">
 
-<img alt="Contribution Graph" src="https://github-readme-activity-graph.vercel.app/graph?username=arifuldaud&theme=react-dark&hide_border=true&area=true" width="100%" />
+<img alt="Contribution Chart" src="https://ghchart.rshah.org/38BDF8/arifuldaud" width="100%" />
 
 </div>
 
