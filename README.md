@@ -159,53 +159,12 @@ Sports section of BFC Live, hosted on a Vercel subdomain.
 
 ### 📈 Contribution Graph
 
-
-## 📊 GitHub Activity
-
 <div align="center">
-
-<table>
-  <tr>
-    <td align="center">
-      <b>⚡ Contribution Calendar</b>
-      <br><br>
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://ghchart.rshah.org/38BDF8/arifuldaud" />
-        <img alt="Contribution Chart" src="https://ghchart.rshah.org/0284C7/arifuldaud" width="100%" />
-      </picture>
-    </td>
-  </tr>
-</table>
-
-<br>
-
-![Followers](https://img.shields.io/github/followers/arifuldaud?style=for-the-badge&logo=github&logoColor=38BDF8&labelColor=0F172A&color=38BDF8)
-![Profile Views](https://komarev.com/ghpvc/?username=arifuldaud&style=for-the-badge&color=38BDF8&labelColor=0F172A&label=VIEWS)
-
-<br>
-
-<table>
-  <tr>
-    <td align="center">
-      <b>🔥 Streak</b>
-      <br><br>
-      <img src="https://streak-stats.demolab.com/?user=arifuldaud&theme=tokyonight&hide_border=true&border_radius=12" alt="GitHub Streak" />
-    </td>
-  </tr>
-</table>
-
-<br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arifuldaud/arifuldaud/output/github-snake-dark.svg" />
-  <img alt="Contribution Snake" src="https://raw.githubusercontent.com/arifuldaud/arifuldaud/output/github-snake.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=arifuldaud&bg_color=0D1117&color=38BDF8&line=38BDF8&point=FFFFFF&area=true&area_color=38BDF8&hide_border=true&radius=16&height=300&custom_title=Md%20Ariful%20Islam%20%7C%20Contribution%20Activity&title_color=FFFFFF" />
+  <img alt="Contribution Graph" src="https://github-readme-activity-graph.vercel.app/graph?username=arifuldaud&bg_color=FFFFFF&color=0284C7&line=0284C7&point=0F172A&area=true&area_color=0284C7&hide_border=true&radius=16&height=300&custom_title=Md%20Ariful%20Islam%20%7C%20Contribution%20Activity&title_color=0F172A" width="100%" />
 </picture>
-
-</div>
-
-<div align="center">
-
-<img alt="Contribution Chart" src="https://ghchart.rshah.org/38BDF8/arifuldaud" width="100%" />
 
 </div>
 
