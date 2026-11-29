@@ -157,12 +157,11 @@ Sports section of BFC Live, hosted on a Vercel subdomain.
 
 ## 📊 GitHub Statistics & Analysis
 
-### 📈 Contribution Graph
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-view.svg" />
-  <img alt="3D Contribution Graph" src="./profile-3d-contrib/profile-green-animate.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arifuldaud/arifuldaud/output/github-snake-dark.svg" />
+  <img alt="Contribution Snake" src="https://raw.githubusercontent.com/arifuldaud/arifuldaud/output/github-snake.svg" />
 </picture>
 
 </div>
