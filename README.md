@@ -160,7 +160,10 @@ Sports section of BFC Live, hosted on a Vercel subdomain.
 ### 📈 Contribution Graph
 <div align="center">
 
-<img alt="Contribution Graph" src="https://activity-graph.herokuapp.com/graph?username=arifuldaud&theme=react-dark&hide_border=true&area=true" width="100%" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-view.svg" />
+  <img alt="3D Contribution Graph" src="./profile-3d-contrib/profile-green-animate.svg" width="100%" />
+</picture>
 
 </div>
 
