@@ -159,8 +159,9 @@ Sports section of BFC Live, hosted on a Vercel subdomain.
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" />
-  <img alt="Contribution Snake" src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arifuldaud/arifuldaud/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/arifuldaud/arifuldaud/output/github-snake.svg" />
+  <img alt="github-snake" src="https://raw.githubusercontent.com/arifuldaud/arifuldaud/output/github-snake.svg" />
 </picture>
 
 </div>
