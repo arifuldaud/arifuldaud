@@ -13,7 +13,7 @@
 </div>
 <div align="center">
 
-[![Skills](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=JavaScript;TypeScript;React;Next.js;Node.js;PostgreSQL;RAG,Docker)](https://github.com/arifuldaud)
+[![Skills](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Python;JavaScript;TypeScript;React;Next.js;Node.js;PostgreSQL;RAG;Docker)](https://github.com/arifuldaud)
 
 </div>
 
@@ -159,7 +159,9 @@ Sports section of BFC Live, hosted on a Vercel subdomain.
 
 ### 📈 Contribution Graph
 <div align="center">
-<img alt="Contribution Graph" src="https://github-readme-activity-graph.vercel.app/graph?username=arifuldaud&theme=react-dark&hide_border=true&area=true" width="100%" />
+
+<img alt="Contribution Graph" src="https://activity-graph.herokuapp.com/graph?username=arifuldaud&theme=react-dark&hide_border=true&area=true" width="100%" />
+
 </div>
 
 ### 🔥 Streak & Stats
