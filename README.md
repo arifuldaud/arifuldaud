@@ -6,7 +6,6 @@
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=googlechrome&logoColor=white)](https://dev.daudbd.com/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/arifuldaud)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:arifuldaud@gmail.com)
 
 ![Profile Views](https://komarev.com/ghpvc/?username=arifuldaud&style=flat-square&color=blue)
 
@@ -156,15 +155,7 @@ Sports section of BFC Live, hosted on a Vercel subdomain.
 ---
 
 ## 📊 GitHub Statistics & Analysis
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arifuldaud/arifuldaud/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/arifuldaud/arifuldaud/output/github-snake.svg" />
-  <img alt="github-snake" src="https://raw.githubusercontent.com/arifuldaud/arifuldaud/output/github-snake.svg" />
-</picture>
-
-</div>
+[![arifuldaud's GitHub stats](https://gitshine.com/card/arifuldaud)](https://gitshine.com/stats/arifuldaud)
 ### 🔥 Streak & Stats
 
 <div align="center">
