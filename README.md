@@ -160,21 +160,7 @@ Sports section of BFC Live, hosted on a Vercel subdomain.
 
 ---
 
-### 🧠 Most Used Languages
 
-<div align="center">
-
-<img height="180" alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=arifuldaud&layout=compact&theme=dark&hide_border=true&langs_count=8" />
-
-</div>
-
----
-
-<div align="center">
-
-💬 Let's connect and build something great together!
-
-</div>
 
 
 
