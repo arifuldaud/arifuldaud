@@ -155,18 +155,15 @@ Sports section of BFC Live, hosted on a Vercel subdomain.
 
 ---
 
-### 🏆 GitHub Stats & Grade
- 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=arifuldaud&show_icons=true&theme=dark&hide_border=true&count_private=true&rank_icon=github" width="49%" alt="arifuldaud's GitHub stats and grade" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=arifuldaud&layout=compact&theme=dark&hide_border=true&langs_count=8" width="49%" alt="arifuldaud's top languages with percentages" />
-</p>
- 
-### 🔥 Streak
- 
-<p align="center">
-  <a href="https://gitshine.com/stats/arifuldaud"><img src="https://gitshine.com/card/arifuldaud?layout=compact" alt="arifuldaud's GitHub streak card" /></a>
-</p>
+## 📊 GitHub Statistics & Analysis
+[![arifuldaud's GitHub stats](https://gitshine.com/card/arifuldaud)](https://gitshine.com/stats/arifuldaud)
+### 🔥 Streak & Stats
+
+<div align="center">
+
+<img height="180" alt="GitHub Streak" src="https://streak-stats.demolab.com/?user=arifuldaud&theme=dark&hide_border=true" />
+
+</div>
 ---
 
 <div align="center">
