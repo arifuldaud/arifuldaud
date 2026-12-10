@@ -163,13 +163,7 @@ Sports section of BFC Live, hosted on a Vercel subdomain.
 
 </div>
 
-### 🔥 Streak & 🧠 Top Languages
-
-<p align="center">
-  <a href="https://gitshine.com/stats/arifuldaud"><img src="https://gitshine.com/card/arifuldaud?layout=compact" width="49%" alt="arifuldaud's GitHub streak card"></a>
-  <a href="https://gitshine.com/stats/arifuldaud"><img src="https://gitshine.com/card/arifuldaud?layout=languages" width="49%" alt="arifuldaud's GitHub top languages card"></a>
-</p>
-
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=arifuldaud&theme=github_dark" width="49%" alt="Most used languages" />
 ---
 
 <div align="center">
