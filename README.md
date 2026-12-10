@@ -20,11 +20,11 @@
 
 I'm a developer from Bangladesh who loves building modern web applications. I learn by building: every concept I study turns into a hands-on project.
 
-- 💻 **Frontend:** comfortable with HTML, CSS, JavaScript, TypeScript, React, Next.js and Tailwind CSS
-- ⚙️ **Backend & Database:** learning Node.js, NestJS, PostgreSQL, Drizzle ORM and Redis
-- 🤖 **AI Engineering:** learning LLMs, RAG, LangChain, Multi-Agent Systems and MCP
-- ☁️ **Production:** learning Docker, NGINX, AWS and CI/CD
-- 🤝 Open to collaborating on **full-stack and open-source** projects
+💻 Frontend: comfortable with HTML, CSS, JavaScript, TypeScript, React, Next.js and Tailwind CSS
+⚙️ Backend & Database: learning Node.js, NestJS, PostgreSQL, Drizzle ORM and Redis
+🤖 AI Engineering: learning LLMs, RAG, LangChain, Multi-Agent Systems and MCP
+☁️ Production: learning Docker, NGINX, AWS and CI/CD
+🤝 Open to collaborating on full-stack and open-source projects
 ---
 
 ## 🛠️ Tech Stack
@@ -75,7 +75,7 @@ I'm a developer from Bangladesh who loves building modern web applications. I le
 
 ### 🔍 SEO & Performance
 
-**SEO Skills**
+SEO Skills
 
 ![SEO](https://img.shields.io/badge/SEO-0F766E?style=for-the-badge&logo=googlesearchconsole&logoColor=white)
 ![Keyword Research](https://img.shields.io/badge/Keyword_Research-4285F4?style=for-the-badge)
@@ -89,7 +89,7 @@ I'm a developer from Bangladesh who loves building modern web applications. I le
 ![Page Speed](https://img.shields.io/badge/Page_Speed-15803D?style=for-the-badge)
 ![Sitemap & Robots](https://img.shields.io/badge/Sitemap_%26_Robots.txt-475569?style=for-the-badge)
 
-**SEO Tools**
+SEO Tools
 
 ![Google Search Console](https://img.shields.io/badge/Search_Console-458CF5?style=for-the-badge&logo=googlesearchconsole&logoColor=white)
 ![Google Analytics](https://img.shields.io/badge/Analytics-E37400?style=for-the-badge&logo=googleanalytics&logoColor=white)
@@ -129,7 +129,6 @@ A tech blog built and hosted on WordPress.
 
 [![Visit Site](https://img.shields.io/badge/Visit_Site-21759B?style=for-the-badge&logo=wordpress&logoColor=white)](https://daudbd.com)
 
-
 ### 📺 BFC Live
 A live TV web application, currently running and accessible online.
 
@@ -146,11 +145,11 @@ Sports section of BFC Live, hosted on a Vercel subdomain.
 
 | Area | Topics |
 | :--- | :--- |
-| **Full-Stack Development** | TypeScript, Next.js, Node.js, Express.js, NestJS, OOP, Authentication, RBAC |
-| **Database Management** | SQL, PostgreSQL, Drizzle ORM, Redis, Vector Databases |
-| **AI Engineering** | LLM, RAG, LangChain, Multi-Agent Systems, Prompt Engineering, Tool Calling, AI Guardrails, Embeddings, MCP |
-| **Production & Deployment** | Docker, Multi-Container Applications, NGINX, AWS, GitHub Actions, CI/CD, VPS |
-| **Software Engineering** | Multi-tenant Architecture, Database Design, SaaS Product Development, Clean Code, Best Practices, System Design, Testing, Scalability |
+| Full-Stack Development | TypeScript, Next.js, Node.js, Express.js, NestJS, OOP, Authentication, RBAC |
+| Database Management | SQL, PostgreSQL, Drizzle ORM, Redis, Vector Databases |
+| AI Engineering | LLM, RAG, LangChain, Multi-Agent Systems, Prompt Engineering, Tool Calling, AI Guardrails, Embeddings, MCP |
+| Production & Deployment | Docker, Multi-Container Applications, NGINX, AWS, GitHub Actions, CI/CD, VPS |
+| Software Engineering | Multi-tenant Architecture, Database Design, SaaS Product Development, Clean Code, Best Practices, System Design, Testing, Scalability |
 
 ---
 
@@ -158,11 +157,11 @@ Sports section of BFC Live, hosted on a Vercel subdomain.
 [![arifuldaud's GitHub stats](https://gitshine.com/card/arifuldaud)](https://gitshine.com/stats/arifuldaud)
 ### 🔥 Streak & Stats
 
----
+<div align="center">
 
+<img height="180" alt="GitHub Streak" src="https://streak-stats.demolab.com/?user=arifuldaud&theme=dark&hide_border=true" />
 
-
-
+</div>
 
 ---
 
