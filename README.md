@@ -166,8 +166,9 @@ Sports section of BFC Live, hosted on a Vercel subdomain.
 
 <div align="center">
 
-<img height="180" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=arifuldaud&show_icons=true&theme=dark&hide_border=true" />
-<img height="180" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=arifuldaud&layout=compact&theme=dark&hide_border=true" />
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=arifuldaud&layout=compact&theme=dark&hide_border=true&langs_count=10"
+    alt="Top Languages" />
 
 </div>
 
